@@ -1,0 +1,30 @@
+function Humain(arm , leg ){
+    this.arm = arm;
+    this.leg = leg;
+}
+Humain.prototype.think = function(){
+    console.log("think");
+}
+const humain1 = new Humain(2,2);
+ humain1.think();
+console.log(humain1);
+
+// console.dir(Humain);
+
+console.log(document.querySelector("h1"));
+
+
+
+    
+class  Car{
+    constructor(price,brand){
+        this.price = price;
+        this.brand = brand;
+    }
+    drive(){
+        console.log("drive");
+    }
+    brake(){
+        console.log("brake");
+    }
+}   console.log(new Car(20000,"bmw"));

@@ -1,0 +1,8 @@
+
+const numberNugget = 12;
+const nuggerprix=2;    
+console.log("vous avez commandé ",
+    numberNugget,"nuggets");
+console.log("le prix total est de ",numberNugget*nuggerprix,"euros");
+
+

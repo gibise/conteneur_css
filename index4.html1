@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Titre</h1>
+    <div class="content container">
+        <div>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque deleniti quia mollitia ab blanditiis maxime nemo error quibusdam numquam exercitationem, odit voluptatem amet repellendus accusamus sapiente, veniam in vero laboriosam porro, placeat quo. Incidunt at non ipsam voluptas corporis nostrum, vitae, quis reiciendis culpa porro cumque excepturi earum nobis blanditiis?
+            </p>
+        </div>
+        <div>
+
+        </div>
+    </div>
+    <div class="content container">
+        <div>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum nemo pariatur accusamus reiciendis iure exercitationem eaque nobis quia, minus fugit modi velit minima doloremque debitis, facere molestiae dignissimos, mollitia nam eveniet culpa odit. Temporibus voluptatibus atque voluptatem sunt impedit ratione, quod, perspiciatis ipsam officia dolores pariatur adipisci libero deserunt corporis.
+            </p>
+        </div>
+    </div>
+    </html><div class="content container">
+        <div>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum nemo pariatur accusamus reiciendis iure exercitationem eaque nobis quia, minus fugit modi velit minima doloremque debitis, facere molestiae dignissimos, mollitia nam eveniet culpa odit. Temporibus voluptatibus atque voluptatem sunt impedit ratione, quod, perspiciatis ipsam officia dolores pariatur adipisci libero deserunt corporis.
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

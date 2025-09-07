@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.content{
+    display: grid;
+    grid-template-columns: repeat(2 , 2fr);
+    grid-gap :20px;
+    text-align: justify;
+
+}
+.root{
+    --container:2000px;
+}
+
+.container{
+    box-sizing: border-box;
+    
+   
+    min-width: var(--container);
+    margin-left: auto;
+    margin-right: auto;
+    margin-left: 20px;
+    margin-right: 20px;
+    
+
+}
